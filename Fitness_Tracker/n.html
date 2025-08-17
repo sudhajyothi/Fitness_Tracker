@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url("https://media.istockphoto.com/id/1299421209/photo/diet-and-exercise-for-weight-loss.jpg?s=2048x2048&w=is&k=20&c=vmXx-25XbiWf6_Zh9L28MhS05Doq5vAj_-hU5wEO_Wg=");
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .button-container {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .button-container button {
+            margin: 5px;
+            padding: 10px 20px;
+            font-size: 30px;
+            background-color: #4CAF50; /* Green */
+            border: none;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+
+        .button-container button:hover {
+            background-color: #45a049; /* Darker Green */
+        }
+
+        .heading-box {
+            padding: 10px 20px;
+            background-color: rgba(255, 0, 0, 0.5); /* Red with 50% opacity */
+            border-radius: 8px;
+        }
+
+        h1 {
+            margin: 0;
+            color: white;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="heading-box">
+        <h1>Nutrition</h1>
+    </div>
+    <div class="button-container">
+        <button onclick="location.href='view_n.php'">View</button>
+        <button onclick="location.href='modify_n.php'">Update</button>
+        <button onclick="location.href='delete_n.php'">Delete</button>
+    </div>
+</body>
+</html>

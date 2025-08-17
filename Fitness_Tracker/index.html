@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SRMAP Database</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background-color: #3d3a50;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  .container {
+    padding: 2rem;
+  }
+  .section {
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+  }
+  .section-header {
+    background-color: #3d3a50;
+    color: white;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: center;
+  }
+  .section-content {
+    display: none;
+    padding: 1rem;
+  }
+  .button {
+    display: block;
+    width: 100%;
+    padding: 0.5rem;
+    margin: 0.5rem 0;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    background-color: #3d3a50;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  .button:hover {
+    background-color: #3d3a50;
+  }
+  footer {
+    background-color: #3d3a50;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>SRMAP Database</h1>
+</header>
+<div class="container">
+  <div class="section">
+    <div class="section-header" onclick="toggleSection(this)">View Data</div>
+    <div class="section-content">
+      <a href="view_users.php" class="button">Users Data</a>
+      <a href="view_g.php" class="button">Goals Data</a>
+      <a href="view_wt.php" class="button">Body Measurement Data</a>
+      <a href="view_n.php" class="button">Nutrition Data</a>
+      <a href="view_ua.php" class="button">User Activity Data</a>
+      <a href="view_w.php" class="button">Workouts Data</a>
+      <a href="view_bdy.php" class="button">Weight Tracking Data</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header" onclick="toggleSection(this)">Modify/Update Data</div>
+    <div class="section-content">
+      <a href="modify_bm.php" class="button">Modify Body Measurements Data</a>
+      <a href="modify_u.php" class="button">Modify Users Data</a>
+      <a href="modify_wt.php" class="button">Modify Weight Tracking Data</a>
+      <a href="modify_ua.php" class="button">Modify User Activities Data</a>
+      <a href="modify_wk.php" class="button">Modify Workout Data</a>
+      <a href="modify_n.php" class="button">Modify Nutrition Data</a>
+      <a href="update_g.php" class="button">Modify Goals Data</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header" onclick="toggleSection(this)">Delete Data</div>
+    <div class="section-content">
+      <a href="delete_u.php" class="button">Delete Users Data</a>
+      <a href="delete_g.php" class="button">Delete Goals Data</a>
+      <a href="delete_n.php" class="button">Delete Nutrition Data</a>
+      <a href="delete_wk.php" class="button">Delete Workout Data</a>
+      <a href="delete_ua.php" class="button">Delete User Activities Data</a>
+      <a href="delete_wt.php" class="button">Delete Weight Tracking Data</a>
+      <a href="delete_bm.php" class="button">Delete Body Measurements Data</a>
+    </div>
+  </div>
+</div>
+<footer>
+  <p>&copy; 2024 SRMAP</p>
+</footer>
+
+<script>
+  function toggleSection(header) {
+    const content = header.nextElementSibling;
+    content.style.display = content.style.display === "block" ? "none" : "block";
+  }
+</script>
+</body>
+</html>
+

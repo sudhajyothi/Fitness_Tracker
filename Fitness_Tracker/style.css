@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #010101;
+    color: rgb(104, 104, 105);
+    text-align: center;
+    padding: 10px 0;
+    transition: background-color 0.3s; /* Add transition effect */
+}
+
+header:hover {
+    background-color: #093145; /* Darker color on hover */
+    color: #fff; /* Change text color on hover */
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: center;
+    color: #f4f4f4;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s; /* Add transition effect */
+}
+
+.button:hover {
+    background-color: black;
+    color: #fff; /* Change text color on hover */
+}
+
+input[type="text"],
+input[type="submit"] {
+    padding: 10px;
+    margin: 5px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: black;
+    color: rgb(173, 173, 192);
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s; /* Add transition effect */
+}
+
+input[type="submit"]:hover {
+    background-color: #555;
+    color: #fff; /* Change text color on hover */
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto; /* Center the table */
+    padding: 20px; /* Add padding */
+}
+
+table,
+th,
+td {
+    border: 1px solid #ccc;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: left;
+}
+
+footer {
+    background-color: #010101;
+    color: rgb(104, 104, 105);
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
